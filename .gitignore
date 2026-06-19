@@ -1,0 +1,35 @@
+# Verilog/VHDL simulation outputs
+*.vcd
+*.fst
+*.ghw
+*.vvp
+*.log
+a.out
+
+# Large book/PDF (optional, recommended to ignore to keep repo small)
+# *.pdf
+Digital Design & Computer Architecture RISC-V Edition.pdf
+
+# Tool-specific build/run dirs (OpenLane, Modelsim, etc.)
+runs/
+**/runs/
+sim_build/
+**/sim_build/
+work/
+**/work/
+
+# Python caching & environments
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+venv/
+
+# OS/IDE junk
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/
+.claude/
+.idea/

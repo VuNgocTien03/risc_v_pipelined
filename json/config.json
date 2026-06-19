@@ -1,0 +1,41 @@
+{
+    "DESIGN_NAME": "top",
+    "VERILOG_FILES": [
+        "dir::../rtl/components/mux2.v",
+        "dir::../rtl/components/mux3.v",
+        "dir::../rtl/components/adder.v",
+        "dir::../rtl/components/regfile.v",
+        "dir::../rtl/components/extend.v",
+        "dir::../rtl/components/alu.v",
+        "dir::../rtl/components/branch_unit.v",
+        "dir::../rtl/core/main_decoder.v",
+        "dir::../rtl/core/alu_decoder.v",
+        "dir::../rtl/core/controller.v",
+        "dir::../rtl/core/hazard_unit.v",
+        "dir::../rtl/stages/fetch_stage.v",
+        "dir::../rtl/stages/decode_stage.v",
+        "dir::../rtl/stages/execute_stage.v",
+        "dir::../rtl/stages/memory_stage.v",
+        "dir::../rtl/stages/writeback_stage.v",
+        "dir::../rtl/core/riscv.v",
+        "dir::../rtl/memory/imem.v",
+        "dir::../rtl/memory/dmem.v",
+        "dir::../rtl/soc/top.v"
+    ],
+    "CLOCK_PORT": "clk",
+    "CLOCK_PERIOD": 20,
+
+    "VERILOG_DEFINES": ["SYNTHESIS"],
+
+    "FP_SIZING": "absolute",
+    "DIE_AREA": [0, 0, 280, 280],
+    "CORE_AREA": [10, 10, 270, 270],
+    "PL_TARGET_DENSITY_PCT": 40,
+
+    "SYNTH_AUTONAME": true,
+    "RUN_LINTER": true,
+
+    "pdk::sky130A": {
+        "CLOCK_PERIOD": 20
+    }
+}
